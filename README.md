@@ -134,7 +134,7 @@
                             </div>
                             <div class="flex items-center gap-3 text-sm">
                                 <span class="w-6 h-6 rounded-full bg-primary-blue text-white flex items-center justify-center font-bold text-xs">3</span>
-                                <span>啟動相機拍攝杜鵑花叢或葉片</span>
+                                <span>啟動相機拍攝薔薇花叢或葉片</span>
                             </div>
                             <div class="flex items-center gap-3 text-sm">
                                 <span class="w-6 h-6 rounded-full bg-primary-blue text-white flex items-center justify-center font-bold text-xs">4</span>
@@ -202,7 +202,7 @@
                         </div>
                         <div>
                             <h4 class="font-bold text-slate-800 text-sm">觀察重點</h4>
-                            <p class="text-xs text-slate-600 mt-1">留意步道兩側灌木叢（如杜鵑花）與老樹下的昆蟲活動。</p>
+                            <p class="text-xs text-slate-600 mt-1">留意步道兩側灌木叢（如薔薇花）與老樹下的昆蟲活動。</p>
                         </div>
                     </div>
 
@@ -253,7 +253,7 @@
                                 <i class="fa-solid fa-tree"></i> 宮燈大道的微縮里山生態
                             </h3>
                             <p class="text-sm text-slate-700 leading-relaxed">
-                                校園裡的宮燈大道就像是都市中的「微縮里山」。高大的喬木（如樟樹、榕樹）提供遮蔭與鳥類棲息；中層的灌木叢（如杜鵑花）則成為傳粉昆蟲與小型節肢動物的庇護所與食草來源。
+                                校園裡的宮燈大道就像是都市中的「微縮里山」。高大的喬木（如樟樹、榕樹）提供遮蔭與鳥類棲息；中層的灌木叢（如薔薇花）則成為傳粉昆蟲與小型節肢動物的庇護所與食草來源。
                             </p>
                         </div>
                         <div class="space-y-2">
@@ -321,7 +321,7 @@
                     </span>
                     <h2 class="font-serif text-2xl sm:text-3xl font-bold text-slate-800">生態攝影師</h2>
                     <p class="text-slate-600 text-sm sm:text-base mt-2">
-                        請在宮燈大道現場尋找<strong class="text-primary-teal">「杜鵑花叢」</strong>或<strong class="text-primary-teal">「杜鵑葉片」</strong>，拍下清晰照片並上傳，即可解鎖生態知識考驗！
+                        請在宮燈大道現場尋找<strong class="text-primary-teal">「薔薇花叢」</strong>或<strong class="text-primary-teal">「薔薇葉片」</strong>，拍下清晰照片並上傳，即可解鎖生態知識考驗！
                     </p>
                 </div>
 
@@ -331,7 +331,7 @@
                         
                         <!-- 圖片預覽框 -->
                         <div id="image-preview-container" class="hidden mb-4 relative rounded-2xl overflow-hidden shadow-md bg-slate-900 aspect-video flex items-center justify-center">
-                            <img id="preview-img" src="" alt="拍攝的杜鵑花照片" class="max-h-64 w-auto object-contain">
+                            <img id="preview-img" src="" alt="拍攝的薔薇花照片" class="max-h-64 w-auto object-contain">
                             <button onclick="resetPhoto()" class="absolute top-2 right-2 bg-black/60 hover:bg-black text-white text-xs px-3 py-1.5 rounded-full backdrop-blur-sm transition">
                                 <i class="fa-solid fa-rotate-right mr-1"></i> 重新拍攝
                             </button>
@@ -342,9 +342,9 @@
                             <div class="w-16 h-16 bg-primary-teal/15 text-primary-teal rounded-full flex items-center justify-center mx-auto text-3xl">
                                 <i class="fa-solid fa-camera"></i>
                             </div>
-                            <h3 class="font-bold text-slate-800">拍攝或上傳杜鵑花照片</h3>
+                            <h3 class="font-bold text-slate-800">拍攝或上傳薔薇花照片</h3>
                             <p class="text-xs text-slate-500 max-w-xs mx-auto">
-                                支援手機直接開啟相機拍照，或從相簿選取現場拍攝的杜鵑花叢 / 葉子圖片。
+                                支援手機直接開啟相機拍照，或從相簿選取現場拍攝的薔薇花叢 / 葉子圖片。
                             </p>
                         </div>
 
@@ -378,41 +378,41 @@
                             <i class="fa-solid fa-spa"></i>
                         </div>
                         <div>
-                            <span class="text-xs font-bold text-primary-blue uppercase">影像辨識成功：杜鵑花 (Rhododendron)</span>
+                            <span class="text-xs font-bold text-primary-blue uppercase">影像辨識成功：薔薇花 (Rosa)</span>
                             <h3 class="font-bold text-slate-800 text-base sm:text-lg">客製化生態考驗</h3>
                         </div>
                     </div>
 
                     <div class="space-y-4">
-                        <p class="font-serif font-bold text-lg sm:text-xl text-slate-800">
-                            題目：這種植物（杜鵑花）在早期校園中扮演什麼生態角色？
+                        <!-- 題目進度指示列 -->
+                        <div class="flex items-center justify-between text-xs font-bold text-slate-500 bg-slate-100 px-4 py-2.5 rounded-xl">
+                            <span id="quiz-progress-text" class="text-primary-teal">第 1 題 / 共 5 題</span>
+                            <div class="flex gap-1.5" id="quiz-dots">
+                                <span class="w-2.5 h-2.5 rounded-full bg-primary-teal"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+                                <span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>
+                            </div>
+                        </div>
+
+                        <p id="quiz-question-text" class="font-serif font-bold text-lg sm:text-xl text-slate-800">
+                            題目載入中...
                         </p>
 
-                        <!-- 選項列表 -->
-                        <div class="space-y-3" id="quiz-options">
-                            <button onclick="checkAnswer(0)" class="quiz-option w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-primary-teal hover:bg-primary-teal/5 transition flex items-start gap-3">
-                                <span class="w-7 h-7 rounded-full bg-slate-100 text-slate-700 font-bold flex items-center justify-center shrink-0 text-sm">A</span>
-                                <span class="text-slate-700 font-medium pt-0.5">作為主要的木材建材，用來建造宮燈大道的紅磚與梁柱</span>
-                            </button>
-
-                            <button onclick="checkAnswer(1)" class="quiz-option w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-primary-teal hover:bg-primary-teal/5 transition flex items-start gap-3">
-                                <span class="w-7 h-7 rounded-full bg-slate-100 text-slate-700 font-bold flex items-center justify-center shrink-0 text-sm">B</span>
-                                <span class="text-slate-700 font-medium pt-0.5">作為校園水生植物，負責淨化池塘水質與提供魚類產卵</span>
-                            </button>
-
-                            <button onclick="checkAnswer(2)" class="quiz-option w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-primary-teal hover:bg-primary-teal/5 transition flex items-start gap-3">
-                                <span class="w-7 h-7 rounded-full bg-slate-100 text-slate-700 font-bold flex items-center justify-center shrink-0 text-sm">C</span>
-                                <span class="text-slate-700 font-medium pt-0.5">提供傳粉昆蟲（如蜜蜂、蝴蝶）花蜜食源，並作為灌木層庇護所與綠籬防塵</span>
-                            </button>
-
-                            <button onclick="checkAnswer(3)" class="quiz-option w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-primary-teal hover:bg-primary-teal/5 transition flex items-start gap-3">
-                                <span class="w-7 h-7 rounded-full bg-slate-100 text-slate-700 font-bold flex items-center justify-center shrink-0 text-sm">D</span>
-                                <span class="text-slate-700 font-medium pt-0.5">屬於高大喬木，主要負責阻擋颱風與提供老鷹築巢</span>
-                            </button>
-                        </div>
+                        <!-- 選項列表 (由 JS 動態渲染) -->
+                        <div class="space-y-3" id="quiz-options"></div>
 
                         <!-- 答題回饋訊息框 (取代 alert) -->
                         <div id="quiz-feedback" class="hidden p-4 rounded-2xl text-sm font-medium"></div>
+
+                        <!-- 下一題按鈕 -->
+                        <div id="next-question-container" class="hidden pt-2 flex justify-end">
+                            <button onclick="nextQuestion()" id="next-question-btn" class="bg-primary-teal hover:bg-[#005557] text-white font-bold px-6 py-3 rounded-xl shadow transition flex items-center gap-2">
+                                <span>前往下一題</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </div>
                     </div>
                 </div>
 
@@ -424,17 +424,17 @@
                         </div>
                         <h3 class="font-serif text-2xl sm:text-3xl font-bold mb-2">恭喜通過關卡二！</h3>
                         <p class="text-white/90 text-sm mb-6">
-                            你已成功完成「宮燈大道的里山共生」生態攝影與知識考驗！杜鵑花叢不僅美化校園，更是都市里山生態系中不可或缺的昆蟲補給站。
+                            你已成功完成「宮燈大道的里山共生」生態攝影與五道生態知識考驗！薔薇花叢不僅美化校園，更是都市里山生態系中不可或缺的昆蟲補給站。
                         </p>
 
                         <!-- 下一關地點提示卡 -->
                         <div class="bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl p-5 text-left">
                             <div class="flex items-center gap-2 text-white font-bold text-sm mb-2">
                                 <i class="fa-solid fa-compass"></i>
-                                <span>【解鎖下一關地點提示】</span>
+                                <span>【解鎖第三關地點提示】</span>
                             </div>
                             <p class="text-white text-sm sm:text-base leading-relaxed font-medium">
-                                離開紅磚綠瓦的宮燈長廊，往地勢較高、擁有書卷氣息與成排大樹的<strong>「書卷廣場（蛋捲廣場）與圖書館周邊林蔭」</strong>前進，尋找下一位生態守護者的蹤跡吧！
+                                「抬頭仰望，巨大的船艦守護著淡水河的入海口。尋找那隻眺望著淡水海岸線的黃色小鴨。」
                             </p>
                         </div>
 
@@ -503,16 +503,16 @@
         // ==========================================
         const ecosystemDataset = [
             {
-                id: 'azalea',
+                id: 'rose',
                 type: 'plant',
                 typeLabel: '伴生植物',
-                name: '平戶杜鵑 (杜鵑花)',
-                scientific: 'Rhododendron × pulchrum',
-                icon: '🌺',
+                name: '校園薔薇 (薔薇花叢)',
+                scientific: 'Rosa spp.',
+                icon: '🌹',
                 badgeColor: 'bg-primary-teal',
-                summary: '宮燈大道最具代表性的灌木，春季盛開粉紅與雪白花朵，枝葉茂密。',
-                description: '常綠或半常綠灌木，葉片表面有細毛，能有效吸附空氣中的懸浮微粒（綠籬防塵功能）。花冠漏斗形，具有明顯的蜜腺斑點（蜜導）。',
-                symbiosis: '花朵提供豐富的蜜源吸引熊蜂、無尾鳳蝶前來授粉；低矮茂密的灌木叢則是蜘蛛、螳螂與小型昆蟲躲避天敵的天然庇護所。',
+                summary: '宮燈大道步道旁常見的開花灌木，花朵具香氣，枝幹帶有皮刺與茂密複葉。',
+                description: '落葉或半常綠灌木，枝幹具有鉤狀皮刺，羽狀複葉邊緣有鋸齒。花朵多為粉紅、桃紅或白色，花蕊豐富且能散發淡雅花香吸引昆蟲。',
+                symbiosis: '花朵提供豐富的蜜源與花粉吸引蜜蜂、食蚜蠅與蝴蝶前來授粉；帶刺且交織茂密的枝葉則是螳螂、蜘蛛與小型昆蟲躲避鳥類捕食的天然安全堡壘。',
                 location: '宮燈大道兩側花圃'
             },
             {
@@ -551,8 +551,8 @@
                 badgeColor: 'bg-primary-blue',
                 summary: '飛行速度極快的鳳蝶，黑色翅膀中央有一道亮麗的青綠色帶狀斑紋。',
                 description: '展翅約 55-65 毫米，雙翅狹長呈三角形，無尾突。喜歡在陽光充足的花叢間快速穿梭吸食花蜜，雄蝶常在潮濕地面吸水。',
-                symbiosis: '成蟲常造訪宮燈大道的杜鵑花叢吸蜜並協助授粉；雌蝶則將卵產在旁邊樟樹的嫩葉上，展現跨植物層的生態連結。',
-                location: '杜鵑花叢與樟樹樹冠間'
+                symbiosis: '成蟲常造訪宮燈大道的薔薇花叢吸蜜並協助授粉；雌蝶則將卵產在旁邊樟樹的嫩葉上，展現跨植物層的生態連結。',
+                location: '薔薇花叢與樟樹樹冠間'
             },
             {
                 id: 'carpenter-bee',
@@ -564,8 +564,8 @@
                 badgeColor: 'bg-primary-blue',
                 summary: '體型圓胖、飛行時發出低沉嗡嗡聲的勤勞傳粉者。',
                 description: '體型碩大且全身覆蓋濃密絨毛，腳部具有特化的花粉籃結構，能夠在氣溫較低的清晨就開始外出採集花蜜與花粉。',
-                symbiosis: '由於杜鵑花花冠較深，體型較大的熊蜂能夠順利鑽入花冠深處觸碰花藥與柱頭，是杜鵑花最有效率的「專屬授粉員」。',
-                location: '盛開的杜鵑花叢內部'
+                symbiosis: '薔薇花擁有豐富的花粉與花藥，熊蜂透過高頻率的「震動授粉（Buzz Pollination）」能有效採集花粉並幫助薔薇完成授粉。',
+                location: '盛開的薔薇花叢內部'
             },
             {
                 id: 'mantis',
@@ -577,7 +577,7 @@
                 badgeColor: 'bg-primary-blue',
                 summary: '潛伏在綠葉間的肉食性昆蟲，擁有鐮刀狀的前足與絕佳保護色。',
                 description: '體色多為翠綠色或褐色，前足腿節內側有明顯的黃白色顆粒突起，能精準捕捉靠近的獵物。',
-                symbiosis: '棲息在杜鵑花與灌木叢中，負責捕食過度繁殖的葉蟬、蝗蟲與蛾類，是維護校園植物健康的「天然生物防治專家」。',
+                symbiosis: '棲息在薔薇花與灌木叢中，負責捕食過度繁殖的蚜蟲、葉蟬與蛾類，是維護校園植物健康的「天然生物防治專家」。',
                 location: '灌木叢葉片背面與枝條'
             }
         ];
@@ -616,6 +616,7 @@
         // ==========================================
         function renderDataset(filterType = 'all') {
             const grid = document.getElementById('dataset-grid');
+            if (!grid) return;
             grid.innerHTML = '';
 
             const filteredData = filterType === 'all' 
@@ -686,8 +687,73 @@
         }
 
         // ==========================================
-        // 4. 互動小遊戲：生態攝影師邏輯
+        // 4. 互動小遊戲：生態攝影師邏輯 (五題選擇題)
         // ==========================================
+        const quizQuestions = [
+            {
+                question: "第 1 題：這種植物（薔薇花）在早期校園中扮演什麼生態角色？",
+                options: [
+                    "作為主要的木材建材，用來建造宮燈大道的紅磚與梁柱",
+                    "作為校園水生植物，負責淨化池塘水質與提供魚類產卵",
+                    "提供傳粉昆蟲（如蜜蜂、蝴蝶）花蜜食源，並作為灌木層庇護所與綠籬防塵",
+                    "屬於高大喬木，主要負責阻擋颱風與提供老鷹築巢"
+                ],
+                correctIndex: 2,
+                correctMsg: "回答正確！薔薇花叢不僅是蜜蜂與蝴蝶的重要蜜源，帶刺且茂密的枝葉更是小型昆蟲的庇護所與天然綠籬。",
+                hintMsg: "提示：薔薇花屬於低矮灌木，且花朵富含花蜜與香氣，對昆蟲與校園環境有什麼幫助呢？"
+            },
+            {
+                question: "第 2 題：教學中提到的「里山（Satoyama）」概念，核心精神為何？",
+                options: [
+                    "將所有人類活動完全趕出自然環境，建立無人禁區",
+                    "人與自然適度互動、和諧共存，創造多樣化的生物棲地",
+                    "只種植單一經濟作物，以追求最高農業產量為目標",
+                    "將山林全部開發成現代化高樓與水泥步道"
+                ],
+                correctIndex: 1,
+                correctMsg: "回答正確！里山精神強調人類適度維護與利用自然，進而維持生物多樣性與生態平衡。",
+                hintMsg: "提示：想想宮燈大道是如何讓人類步道與動植物棲地共存的呢？"
+            },
+            {
+                question: "第 3 題：薔薇花枝幹上的「皮刺」以及茂密枝葉，對校園生態有什麼正面幫助？",
+                options: [
+                    "能分泌劇毒殺死所有靠近的蝴蝶與蜜蜂",
+                    "形成天然防護屏障，讓小型昆蟲與鳥類能躲避天敵",
+                    "用來吸收地下水並引發土壤流失",
+                    "讓薔薇花能夠在深海中順利呼吸"
+                ],
+                correctIndex: 1,
+                correctMsg: "回答正確！帶刺且交織的灌木叢能阻擋較大型掠食者，成為小型生物的安全堡壘。",
+                hintMsg: "提示：在生態資料集中，薔薇的枝幹結構能為小型生物提供什麼樣的功能？"
+            },
+            {
+                question: "第 4 題：在宮燈大道的微縮生態系中，「青帶鳳蝶」展現了哪種跨植物層的連結？",
+                options: [
+                    "成蟲在薔薇花叢吸蜜授粉，雌蝶則將卵產在旁邊樟樹的嫩葉上",
+                    "幼蟲專吃紅磚牆的青苔，成蟲則躲在池塘水底",
+                    "一生都只停留在榕樹的氣生根上，從不飛行",
+                    "只吃石頭上的灰塵，不需要任何植物"
+                ],
+                correctIndex: 0,
+                correctMsg: "回答正確！成蟲訪花吸蜜、幼蟲以特定食草（樟樹）為食，展現了多層次植物群落的重要性。",
+                hintMsg: "提示：青帶鳳蝶成蟲需要花蜜，而它的幼蟲專屬食草是宮燈大道旁哪一種有香氣的大樹呢？"
+            },
+            {
+                question: "第 5 題：潛伏在薔薇與灌木葉片間的「寬腹螳螂」，在生態系中扮演什麼重要角色？",
+                options: [
+                    "負責幫薔薇花搬運種子到遠方播種",
+                    "捕食過度繁殖的蚜蟲與葉蟬，擔任天然生物防治專家",
+                    "專門啃食樟樹樹幹，加速老樹枯萎",
+                    "在土壤中挖掘地道，幫助蚯蚓冬眠"
+                ],
+                correctIndex: 1,
+                correctMsg: "太棒了！寬腹螳螂是肉食性益蟲，能有效控制害蟲數量，維持校園植物的健康！",
+                hintMsg: "提示：螳螂擁有鐮刀狀前足與綠色保護色，在葉片間主要是為了捕食什麼呢？"
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+
         function handleImageUpload(event) {
             const file = event.target.files[0];
             if (!file) return;
@@ -716,52 +782,100 @@
             document.getElementById('image-preview-container').classList.add('hidden');
             document.getElementById('analyze-btn-container').classList.add('hidden');
             
-            // 隱藏題目與通關畫面
+            // 重置測驗狀態並隱藏題目與通關畫面
+            currentQuestionIndex = 0;
             document.getElementById('step-quiz').classList.add('hidden');
             document.getElementById('step-complete').classList.add('hidden');
         }
 
         function triggerQuiz() {
-            // 隱藏分析按鈕，顯示客製化選擇題
+            // 隱藏分析按鈕，初始化並顯示第一題選擇題
             document.getElementById('analyze-btn-container').classList.add('hidden');
+            currentQuestionIndex = 0;
+            renderQuestion(currentQuestionIndex);
+
             const quizSection = document.getElementById('step-quiz');
             quizSection.classList.remove('hidden');
             quizSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
 
+        function renderQuestion(index) {
+            const qData = quizQuestions[index];
+            const labels = ['A', 'B', 'C', 'D'];
+
+            // 更新進度文字與圓點
+            document.getElementById('quiz-progress-text').textContent = `第 ${index + 1} 題 / 共 ${quizQuestions.length} 題`;
+            const dotsContainer = document.getElementById('quiz-dots');
+            dotsContainer.innerHTML = quizQuestions.map((_, i) => {
+                if (i < index) return `<span class="w-2.5 h-2.5 rounded-full bg-primary-blue"></span>`;
+                if (i === index) return `<span class="w-2.5 h-2.5 rounded-full bg-primary-teal ring-2 ring-primary-teal/30"></span>`;
+                return `<span class="w-2.5 h-2.5 rounded-full bg-slate-300"></span>`;
+            }).join('');
+
+            // 更新題目文字
+            document.getElementById('quiz-question-text').textContent = qData.question;
+
+            // 渲染選項按鈕
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = qData.options.map((optText, i) => `
+                <button onclick="checkAnswer(${i})" class="quiz-option w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-primary-teal hover:bg-primary-teal/5 transition flex items-start gap-3">
+                    <span class="w-7 h-7 rounded-full bg-slate-100 text-slate-700 font-bold flex items-center justify-center shrink-0 text-sm">${labels[i]}</span>
+                    <span class="text-slate-700 font-medium pt-0.5">${optText}</span>
+                </button>
+            `).join('');
+
+            // 隱藏回饋與下一題按鈕
+            const feedback = document.getElementById('quiz-feedback');
+            feedback.classList.add('hidden');
+            document.getElementById('next-question-container').classList.add('hidden');
+        }
+
         function checkAnswer(selectedIndex) {
-            const correctIndex = 2; // 正確答案為選項 C (索引 2)
+            const qData = quizQuestions[currentQuestionIndex];
             const options = document.querySelectorAll('.quiz-option');
             const feedback = document.getElementById('quiz-feedback');
 
             // 重置所有選項樣式
-            options.forEach((opt, idx) => {
+            options.forEach(opt => {
                 opt.classList.remove('border-rose-500', 'bg-rose-50', 'border-primary-teal', 'bg-primary-teal/10');
             });
 
             feedback.classList.remove('hidden', 'bg-rose-100', 'text-rose-800', 'bg-primary-teal/15', 'text-primary-teal');
 
-            if (selectedIndex === correctIndex) {
+            if (selectedIndex === qData.correctIndex) {
                 // 答對邏輯
                 options[selectedIndex].classList.add('border-primary-teal', 'bg-primary-teal/10');
                 feedback.classList.add('bg-primary-teal/15', 'text-primary-teal');
-                feedback.innerHTML = '<i class="fa-solid fa-circle-check mr-1.5"></i> <strong>回答正確！</strong>杜鵑花叢不僅是蜜蜂與蝴蝶的重要蜜源，茂密的枝葉更是小型昆蟲的庇護所與天然綠籬。';
+                feedback.innerHTML = `<i class="fa-solid fa-circle-check mr-1.5"></i> <strong>回答正確！</strong>${qData.correctMsg}`;
                 
                 // 鎖定選項按鈕避免重複點擊
                 options.forEach(opt => opt.disabled = true);
 
-                // 顯示通關與下一關提示
-                setTimeout(() => {
-                    const completeSection = document.getElementById('step-complete');
-                    completeSection.classList.remove('hidden');
-                    completeSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }, 600);
+                // 判斷是否還有下一題
+                if (currentQuestionIndex < quizQuestions.length - 1) {
+                    const nextContainer = document.getElementById('next-question-container');
+                    nextContainer.classList.remove('hidden');
+                } else {
+                    // 五題全數答對，顯示通關與第三關提示
+                    setTimeout(() => {
+                        const completeSection = document.getElementById('step-complete');
+                        completeSection.classList.remove('hidden');
+                        completeSection.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }, 600);
+                }
 
             } else {
                 // 答錯邏輯
                 options[selectedIndex].classList.add('border-rose-500', 'bg-rose-50');
                 feedback.classList.add('bg-rose-100', 'text-rose-800');
-                feedback.innerHTML = '<i class="fa-solid fa-circle-xmark mr-1.5"></i> <strong>再想一想喔！</strong>提示：杜鵑花屬於低矮灌木，且花朵富含花蜜，對昆蟲與校園環境有什麼幫助呢？請重新選擇！';
+                feedback.innerHTML = `<i class="fa-solid fa-circle-xmark mr-1.5"></i> <strong>再想一想喔！</strong>${qData.hintMsg} 請重新選擇！`;
+            }
+        }
+
+        function nextQuestion() {
+            if (currentQuestionIndex < quizQuestions.length - 1) {
+                currentQuestionIndex++;
+                renderQuestion(currentQuestionIndex);
             }
         }
 
